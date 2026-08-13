@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  color: #1f2937;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.home-container {
+  min-height: 100vh;
+  padding: 40px;
+}
+
+.home-header {
+  max-width: 1100px;
+  margin: 0 auto 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.home-header h1 {
+  margin: 0;
+}
+
+.logout-button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #dc2626;
+  color: white;
+}
+
+.skills-section {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.skills-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.skill-card {
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.skill-image {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 15px;
+}
+
+.skill-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.skill-info h3 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+
+.skill-info p {
+  color: #6b7280;
+}
+
+.skill-level {
+  margin-top: 15px;
+}
+
+.skill-level label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.skill-level select {
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+}
+
+.delete-button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border: none;
+  border-radius: 7px;
+  background: #ef4444;
+  color: white;
+}
+
+.add-section {
+  max-width: 1100px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+}
+
+.add-form {
+  display: flex;
+  gap: 15px;
+  align-items: end;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.form-group select {
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+}
+
+.add-button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: white;
+}
+
+.error-message {
+  max-width: 1100px;
+  margin: 0 auto 20px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+@media (max-width: 700px) {
+  .home-container {
+    padding: 20px;
+  }
+
+  .home-header {
+    align-items: flex-start;
+  }
+
+  .add-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
